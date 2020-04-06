@@ -1,3 +1,3 @@
 
 ***
-Vibra - Self learning
+Vibra - Selflearning
