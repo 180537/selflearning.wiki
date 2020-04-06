@@ -1,3 +1,0 @@
-
-***
-Vibra - Selflearning
