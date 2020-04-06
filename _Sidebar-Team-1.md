@@ -1,38 +1,35 @@
-[Knowledge Repository](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)<br>
-[Deployment Schedule](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)<br>
-[Release Plans](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)<br>
-[Developer Guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
-[Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))<br>
+* [Knowledge Repository](https://github.com/ServerSelectorX/ServerSelectorX/wiki/YouTube-tutorials)
+* [Deployment Schedule](https://github.com/ServerSelectorX/ServerSelectorX/wiki/FAQ)
+* [Release Plans](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Config-examples)
+* [Developer Guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))
+* [Known issues](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Known-issues-(premium))
 
 #### Technocrats
-[Self Service (FAQ)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)<br>
-[Priority Chart](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)<br>
-[Team/Escalation Matrix](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
+[Self Service (FAQ)](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Features)
+[Priority Chart](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Installation)
+[Team/Escalation Matrix](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)
 
 #### ICON
 ###### Supersonic
-  * [FP Documents](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
+  * [FP Documents](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)
+  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)
 ###### ICONics
-  * [BSI & PDF Documents](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
+  * [BSI & PDF Documents](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)
+  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)
 + ###### Gin & Tonics
-  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
+  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)
+  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)
 + ###### IDIT
-  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
+  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)
+  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)
 + ###### Prod Support
-  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
-  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
+  * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)
+  * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)
 
 ### First Look
-[Installation guide](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)<br>
-
+[Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-%7C-Installation-Instructions)
 ### SQ
-[Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
-[Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
-
+[Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)
 ### OQP
-[Installing SSX-Connector](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)<br>
-[Pterodactyl Panel](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Using-SSX-premium-with-Pterodactyl-panel)<br>
+[Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Installing-SSX-Connector)
+
