@@ -10,10 +10,10 @@
 [Team/Escalation Matrix](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Free-%7C-Server-Pinging)<br>
 
 #### ICON
-+ ###### Supersonic
+###### Supersonic
   * [FP Documents](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
   * [Menu 1](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
-+ ###### ICONics
+###### ICONics
   * [BSI & PDF Documents](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium)<br>
   * [Menu 2](https://github.com/ServerSelectorX/ServerSelectorX/wiki/Premium-Features)<br>
 + ###### Gin & Tonics
